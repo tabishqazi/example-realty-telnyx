@@ -1,0 +1,54 @@
+{
+  "recordedAt": "2026-12-04T12:17:06.542Z",
+  "gitCommit": null,
+  "sourceStatus": "Local source hashes describe these files. Provider revisions do not independently attest source equality. See the inline Phase 9 record.",
+  "node": "v22.19.0",
+  "edgeCli": "0.7.3",
+  "sdk": "0.16.1",
+  "services": [
+    {
+      "name": "demo-crm-api",
+      "revision": "6fd0354e-43fb-421b-abfd-a77dd0609cad",
+      "shippedAt": "2026-12-04T11:25:47.355353Z",
+      "runtimeImage": "ghcr.io/team-telnyx/edge-compute-function-runtimes/typescript@sha256:412fc00b81fad49a85e9e1513c9e5c114d14b262c141a14cbb90ce06dd1627a8",
+      "deployStatus": "deploy_ok",
+      "providerCommit": null,
+      "localSourceSha256": "01fea8aa22af7a8b866e4b2d3777f4a5f587de68fb60e2f2ce6489026424240b",
+      "sourceScopeNote": "Hash covers shared/, <service>/src, <service>/telnyx.toml and <service>/package-lock.json only. It does not attest that the provider built identical bytes from these files."
+    },
+    {
+      "name": "tools-api",
+      "revision": "b8f5ea8f-aa8d-40be-8a52-2092decbed99",
+      "shippedAt": "2026-12-04T11:28:09.143919Z",
+      "runtimeImage": "ghcr.io/team-telnyx/edge-compute-function-runtimes/typescript@sha256:412fc00b81fad49a85e9e1513c9e5c114d14b262c141a14cbb90ce06dd1627a8",
+      "deployStatus": "deploy_ok",
+      "providerCommit": null,
+      "localSourceSha256": "1775c58de0701c95913e84550269ee7fff7fbceb6ebf73760c7c45fcc01f556a",
+      "sourceScopeNote": "Hash covers shared/, <service>/src, <service>/telnyx.toml and <service>/package-lock.json only. It does not attest that the provider built identical bytes from these files."
+    },
+    {
+      "name": "context-api",
+      "revision": "cb28fc31-a038-4f4f-9897-429eb5a1f589",
+      "shippedAt": "2026-12-02T12:03:32.766254Z",
+      "runtimeImage": "ghcr.io/team-telnyx/edge-compute-function-runtimes/typescript@sha256:412fc00b81fad49a85e9e1513c9e5c114d14b262c141a14cbb90ce06dd1627a8",
+      "deployStatus": "deploy_ok",
+      "providerCommit": null,
+      "localSourceSha256": "1f3acd18e88986a21e28f1e6387a377144fbeb34096897847cbef60127ce5d75",
+      "sourceScopeNote": "Hash covers shared/, <service>/src, <service>/telnyx.toml and <service>/package-lock.json only. It does not attest that the provider built identical bytes from these files."
+    },
+    {
+      "name": "monitor-api",
+      "revision": "61512d2d-336c-4eb9-90be-c49121820647",
+      "shippedAt": "2026-12-04T12:13:10.500948Z",
+      "runtimeImage": "ghcr.io/team-telnyx/edge-compute-function-runtimes/typescript@sha256:412fc00b81fad49a85e9e1513c9e5c114d14b262c141a14cbb90ce06dd1627a8",
+      "deployStatus": "deploy_ok",
+      "providerCommit": null,
+      "localSourceSha256": "cea6158f4cadfecf548871c2845bcf3deca27e2aa83e89d1098970c75e7446aa",
+      "sourceScopeNote": "Hash covers shared/, <service>/src, <service>/telnyx.toml and <service>/package-lock.json only. It does not attest that the provider built identical bytes from these files."
+    }
+  ],
+  "assistantExportSha256": "78de397f671b4c83253f24813aee7c92eedb4ac7d35dae9b2371eb22d5b877a7",
+  "assistantVersion": "20261204T112431054749",
+  "fixtureEpoch": "2026-12-01T10:40:21.506Z",
+  "gitWorktreeDirty": true
+}

@@ -1,0 +1,40 @@
+node_modules/
+dist/
+coverage/
+.tools/
+.opencode/node_modules/
+.env
+.env.*
+!.env.example
+*.log
+auth.json
+.DS_Store
+docs/ACCOUNT_ACCESS_UNBLOCK.md
+
+# Per-function Edge artifacts
+**/node_modules/
+**/telnyx-env.d.ts
+**/.telnyx-edge/
+local-context.json
+
+# Local-only secret material for hosted-check scripts (never committed)
+secrets.local.json
+local-call-*.json
+.opencode/local-run-*
+.monitor/
+
+# Isolated clean-verification trees created by scripts/verify-clean.mjs
+.verification/
+
+# Local development state
+.opencode/
+
+# Generated Python files and local development launchers
+__pycache__/
+*.py[cod]
+/scripts/run-opencode-*.mjs
+
+# Keep project documentation local; publish only the root README
+/docs/
+*.md
+!/README.md

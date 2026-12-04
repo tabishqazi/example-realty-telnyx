@@ -1,0 +1,11 @@
+name = "demo-crm-api"
+main = "src/index.ts"
+compatibility_date = "2026-05-01"
+
+[[actors]]
+binding = "CRM"
+type = "DemoCRMActor"
+
+[edge_compute]
+func_id = "d1c52bb8-a450-4ba3-aef9-3485612a6ac9"
+func_name = "demo-crm-api"

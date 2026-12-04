@@ -1,0 +1,105 @@
+{
+  "allowed_tools": [
+    "get_service_status",
+    "search_properties",
+    "get_property_details",
+    "get_visit_slots",
+    "prepare_visit",
+    "confirm_visit_proposal",
+    "create_site_visit",
+    "get_visit_operation_status",
+    "request_advisor_callback"
+  ],
+  "store_fields_as_variables": [
+    {
+      "tool_name": "get_service_status",
+      "name": "service_verified",
+      "value_path": "status"
+    },
+    {
+      "tool_name": "search_properties",
+      "name": "search_outcome",
+      "value_path": "outcome"
+    },
+    {
+      "tool_name": "search_properties",
+      "name": "proposal_state",
+      "value_path": "proposal_state"
+    },
+    {
+      "tool_name": "search_properties",
+      "name": "confirmation_status",
+      "value_path": "confirmation_status"
+    },
+    {
+      "tool_name": "prepare_visit",
+      "name": "proposal_state",
+      "value_path": "proposal_state"
+    },
+    {
+      "tool_name": "prepare_visit",
+      "name": "confirmation_status",
+      "value_path": "confirmation_status"
+    },
+    {
+      "tool_name": "confirm_visit_proposal",
+      "name": "proposal_state",
+      "value_path": "proposal_state"
+    },
+    {
+      "tool_name": "confirm_visit_proposal",
+      "name": "confirmation_status",
+      "value_path": "confirmation_status"
+    },
+    {
+      "tool_name": "create_site_visit",
+      "name": "proposal_state",
+      "value_path": "proposal_state"
+    },
+    {
+      "tool_name": "create_site_visit",
+      "name": "confirmation_status",
+      "value_path": "confirmation_status"
+    },
+    {
+      "tool_name": "get_visit_operation_status",
+      "name": "proposal_state",
+      "value_path": "proposal_state"
+    },
+    {
+      "tool_name": "get_visit_operation_status",
+      "name": "confirmation_status",
+      "value_path": "confirmation_status"
+    },
+    {
+      "tool_name": "create_site_visit",
+      "name": "booking_outcome",
+      "value_path": "outcome"
+    },
+    {
+      "tool_name": "create_site_visit",
+      "name": "pending_operation_id",
+      "value_path": "operationId"
+    },
+    {
+      "tool_name": "get_visit_operation_status",
+      "name": "booking_outcome",
+      "value_path": "outcome"
+    },
+    {
+      "tool_name": "get_visit_operation_status",
+      "name": "pending_operation_id",
+      "value_path": "operationId"
+    },
+    {
+      "tool_name": "request_advisor_callback",
+      "name": "callback_outcome",
+      "value_path": "outcome"
+    },
+    {
+      "tool_name": "prepare_visit",
+      "name": "proposal_readback",
+      "value_path": "summary"
+    }
+  ]
+}

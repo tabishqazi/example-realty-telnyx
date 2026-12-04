@@ -1,0 +1,16 @@
+name = "context-api"
+main = "src/index.ts"
+compatibility_date = "2026-05-01"
+
+# Reference (no class shipped here) to the InquiryActor owned by tools-api.
+[[actors]]
+binding = "INQUIRY"
+type = "InquiryActor"
+
+# Feature flags + agency config. Read at initialization time to derive routing.
+[storage.kv.CONFIG]
+id = "619ffba5-9a7a-4705-baf6-c4b48e7b8d18"
+
+[edge_compute]
+func_id = "9fcda019-5b84-4002-b20a-7f4e9fb0a393"
+func_name = "context-api"

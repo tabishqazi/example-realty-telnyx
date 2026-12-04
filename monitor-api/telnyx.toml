@@ -1,0 +1,7 @@
+name = "monitor-api"
+main = "src/index.ts"
+compatibility_date = "2026-05-01"
+
+[edge_compute]
+func_id = "6e471f2d-f776-4056-89b8-2bffd81a9462"
+func_name = "monitor-api"

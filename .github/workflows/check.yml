@@ -1,0 +1,36 @@
+name: Check
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.19.0
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            demo-crm-api/package-lock.json
+            tools-api/package-lock.json
+            context-api/package-lock.json
+            monitor-api/package-lock.json
+      - name: Confirm Node version
+        run: node -v
+      - name: Install root dependencies
+        run: npm ci
+      - name: Install demo-crm-api dependencies
+        run: npm ci --prefix demo-crm-api
+      - name: Install tools-api dependencies
+        run: npm ci --prefix tools-api
+      - name: Install context-api dependencies
+        run: npm ci --prefix context-api
+      - name: Install monitor-api dependencies
+        run: npm ci --prefix monitor-api
+      - name: Run typechecks, tests and build
+        run: npm run check

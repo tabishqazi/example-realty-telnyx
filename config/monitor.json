@@ -1,0 +1,7 @@
+{
+  "context": "https://context-api-9fcda019-5.telnyxcompute.com",
+  "tools": "https://tools-api-5531d4c9-d.telnyxcompute.com",
+  "crm": "https://demo-crm-api-d1c52bb8-a.telnyxcompute.com",
+  "port": 8791,
+  "hostedMonitor": "https://monitor-api-6e471f2d-f.telnyxcompute.com"
+}
