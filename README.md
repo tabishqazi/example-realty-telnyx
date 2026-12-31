@@ -41,7 +41,7 @@ The catalog is fictional. Authentication, state persistence, shared booking capa
 
 All four Edge Functions are publicly deployed with `telnyx-edge ship`. The AI Assistant is published separately through the Telnyx Assistants API. GitHub holds the source and CI workflow; it does not host the voice service or replace the Telnyx deployment.
 
-For browser testing, an account member can open the [Telnyx Portal](https://portal.telnyx.com), select **AI Assistants → Example Realty**, and start the browser voice test. Assistant ID: `assistant-97b2ea22-9cfe-4d36-a4d5-c7a7b0de0a7c`. Allow microphone access, unmute and use headphones. Browser and phone-call evidence are recorded separately; the verification section summarizes the latest phone result.
+
 
 ### Suggested caller journey
 
